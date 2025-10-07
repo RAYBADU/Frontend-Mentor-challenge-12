@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Frontend Mentor | NFT preview card component</title>
+    <link
+      rel="shortcut icon"
+      href="./images/favicon-32x32.png"
+      type="image/x-icon"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[hsl(217,54%,11%)] font-[Outfit]">
+    <div
+      class="card absolute top-1/2 left-1/2 transform -translate-1/2 bg-[hsl(216,50%,16%)] w-[20rem] shadow-md px-6 py-6 rounded-xl"
+    >
+      <div class="relative group">
+        <img
+          src="./images/image-equilibrium.jpg"
+          alt=""
+          class="cursor-pointer rounded-xl"
+        />
+        <!-- Overlay -->
+        <div
+          class="bg-[hsl(178,100%,50%)] opacity-0 group-hover:opacity-50 transition absolute top-0 inset-0 rounded-xl flex items-center justify-center cursor-pointer"
+        >
+          <img src="./images/icon-view.svg" alt="" class="" />
+        </div>
+      </div>
+      <p
+        class="text-white font-semibold mt-4 text-lg hover:text-[hsl(178,100%,50%)] transition cursor-pointer"
+      >
+        Equilibrium #3429
+      </p>
+      <p class="mt-5 text-[hsl(215,51%,70%)]">
+        Our Equilibrium collection promotes balance and calm.
+      </p>
+      <div class="flex justify-between mt-4">
+        <p>
+          <img src="./images/icon-ethereum.svg" alt="" class="inline" /><span
+            class="inline text-[hsl(178,100%,50%)]"
+          >
+            0.041 ETH
+          </span>
+        </p>
+        <p>
+          <img src="./images/icon-clock.svg" alt="" class="inline" /><span
+            class="text-[hsl(215,51%,70%)] items-center"
+          >
+            3 days left
+          </span>
+        </p>
+      </div>
+      <hr class="mt-4 text-[hsl(215,32%,27%)]" />
+      <div class="flex space-x-4 items-center mt-2">
+        <img
+          src="./images/image-avatar.png"
+          alt=""
+          class="size-10 rounded-full border-white border-2"
+        />
+        <p class="text-[hsl(215,51%,70%)]">
+          Creation of
+          <span
+            class="text-white hover:text-[hsl(178,100%,50%)] transition cursor-pointer"
+            >Jules Wyvern</span
+          >
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
